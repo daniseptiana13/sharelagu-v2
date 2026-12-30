@@ -1,0 +1,64 @@
+ShareLagu/
+│
+├── app.js
+├── package.json
+├── db.js
+├── db.json
+│
+├── database/
+│
+├── routes/
+│   ├── songs.js
+│   ├── users.js
+│   ├── playlists.js
+│   ├── upload.js
+│   ├── auth.js
+│   └── admin.js
+│
+├── middleware/
+│   ├── auth.js
+│   ├── creator.js
+│   ├── admin.js
+│   └── upload.js
+│
+├── uploads/
+│   ├── covers/
+│   └── songs/
+│
+├── public/
+│   ├── index.html
+│   │
+│   ├── pages/
+│   │   ├── home.html
+│   │   ├── search.html
+│   │   ├── library.html
+│   │   ├── playlist.html
+│   │   ├── profile.html
+│   │   ├── artist.html
+│   │   ├── album.html
+│   │   └── login.html
+│   │
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── layout.css
+│   │   ├── player.css
+│   │   ├── home.css
+│   │   ├── search.css
+│   │   └── profile.css
+│   │
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── api.js
+│   │   ├── player.js
+│   │   ├── search.js
+│   │   ├── home.js
+│   │   ├── profile.js
+│   │   └── auth.js
+│   │
+│   └── assets/
+│       ├── logo/
+│       ├── icons/
+│       ├── default-cover/
+│       └── avatar/
+│
+└── README.md

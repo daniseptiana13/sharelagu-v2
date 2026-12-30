@@ -1,0 +1,58 @@
+<div class="auth-wrap">
+    <div class="auth-card">
+        <img src="/assets/logo/logo.png" alt="ShareLagu" class="auth-logo">
+        <p style="text-align:center;color:var(--text-secondary);font-size:14px;margin-bottom:20px;">Masuk atau daftar untuk mengunggah lagu, membuat playlist, like, komentar, dan mengikuti kreator.</p>
+
+        <div class="auth-tabs">
+            <button class="auth-tab active" id="tabLogin">Masuk</button>
+            <button class="auth-tab" id="tabRegister">Daftar</button>
+        </div>
+
+        <div id="authError" class="hidden" style="background:rgba(241,94,108,.16);color:#ff8a95;padding:10px 14px;border-radius:10px;font-size:13px;margin-bottom:14px;"></div>
+
+        <form id="loginForm">
+            <div class="field">
+                <label for="loginIdentifier">Username atau Email</label>
+                <input class="input" id="loginIdentifier" type="text" placeholder="dani" required autocomplete="username">
+            </div>
+            <div class="field">
+                <label for="loginPassword">Password</label>
+                <input class="input" id="loginPassword" type="password" placeholder="••••••" required autocomplete="current-password">
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;margin-top:4px;">Masuk ke ShareLagu</button>
+        </form>
+
+        <form id="registerForm" class="hidden">
+            <div class="field">
+                <label for="regDisplayName">Nama Tampilan</label>
+                <input class="input" id="regDisplayName" type="text" placeholder="Contoh: Ardi Pratama" required>
+            </div>
+            <div class="field">
+                <label for="regUsername">Username (tanpa spasi)</label>
+                <input class="input" id="regUsername" type="text" placeholder="ardi_music" required>
+            </div>
+            <div class="field">
+                <label for="regEmail">Email (opsional)</label>
+                <input class="input" id="regEmail" type="email" placeholder="kamu@email.com">
+            </div>
+            <div class="field">
+                <label for="regPassword">Password (min. 6 karakter)</label>
+                <input class="input" id="regPassword" type="password" minlength="6" placeholder="••••••" required>
+            </div>
+            <div class="field">
+                <label for="regRole">Jenis Akun</label>
+                <select class="select" id="regRole">
+                    <option value="user">Pendengar & Uploader Komunitas</option>
+                    <option value="artist">Musisi / Kreator Musik</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;margin-top:4px;">Buat Akun Gratis</button>
+        </form>
+
+        <div class="auth-hint">
+            <strong>Akun demo siap pakai:</strong><br>
+            Username: <code>dani</code> &nbsp;•&nbsp; Password: <code>sharelagu123</code>
+            <button type="button" class="btn btn-secondary btn-sm" id="fillDemoBtn" style="margin-top:8px;width:100%;">Isi Otomatis Akun Demo</button>
+        </div>
+    </div>
+</div>

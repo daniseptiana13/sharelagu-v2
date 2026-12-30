@@ -1,0 +1,131 @@
+<div class="page-wrap">
+    <div style="margin-bottom:22px;">
+        <h1 style="font-size:30px;font-weight:800;letter-spacing:-0.02em;">Upload Studio</h1>
+        <p style="color:var(--text-secondary);font-size:14.5px;margin-top:4px;">Bagikan karya musikmu ke komunitas ShareLagu — mendukung MP3, WAV, M4A, OGG, dan FLAC hingga 50 MB.</p>
+    </div>
+
+    <div id="uploadAuthNotice"></div>
+
+    <form id="uploadForm" class="upload-grid" enctype="multipart/form-data">
+        <div class="studio-card">
+            <div class="form-row-2">
+                <div class="field">
+                    <label for="upTitle">Judul Lagu *</label>
+                    <input class="input" id="upTitle" name="title" type="text" placeholder="Contoh: Senja di Kota" required>
+                </div>
+                <div class="field">
+                    <label for="upArtist">Nama Artis *</label>
+                    <input class="input" id="upArtist" name="artist" type="text" placeholder="Nama artis atau band" required>
+                </div>
+            </div>
+
+            <div class="form-row-2">
+                <div class="field">
+                    <label for="upAlbum">Album / EP</label>
+                    <input class="input" id="upAlbum" name="album" type="text" placeholder="Single">
+                </div>
+                <div class="field">
+                    <label for="albumType">Jenis Rilis</label>
+                    <select class="select" name="albumType" id="albumType">
+                        <option value="single">Single</option>
+                        <option value="ep">EP</option>
+                        <option value="album">Album</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row-2" id="trackDiscRow">
+                <div class="field">
+                    <label for="trackNumber">Track Number</label>
+                    <input class="input" type="number" id="trackNumber" name="trackNumber" value="1" min="1">
+                </div>
+                <div class="field">
+                    <label for="discNumber">Disc Number</label>
+                    <input class="input" type="number" id="discNumber" name="discNumber" value="1" min="1">
+                </div>
+            </div>
+
+            <div class="form-row-2">
+                <div class="field">
+                    <label for="upGenre">Genre</label>
+                    <select class="select" id="upGenre" name="genre">
+                        <option value="Pop">Pop</option>
+                        <option value="Indie Pop">Indie Pop</option>
+                        <option value="Indie">Indie</option>
+                        <option value="Akustik">Akustik</option>
+                        <option value="Lo-Fi">Lo-Fi</option>
+                        <option value="Rock">Rock</option>
+                        <option value="Pop Jawa">Pop Jawa</option>
+                        <option value="Dangdut">Dangdut</option>
+                        <option value="Electronic">Electronic</option>
+                        <option value="Hip-Hop">Hip-Hop</option>
+                        <option value="R&B">R&B</option>
+                        <option value="Jazz">Jazz</option>
+                        <option value="Ambient">Ambient</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="upYear">Tahun Rilis</label>
+                    <input class="input" id="upYear" name="year" type="number" value="2026" min="1950" max="2035">
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="upDesc">Cerita / Deskripsi Lagu</label>
+                <textarea class="textarea" id="upDesc" name="description" placeholder="Ceritakan inspirasi atau proses pembuatan lagu ini (tampil di Feed Kreator)..."></textarea>
+            </div>
+
+            <div class="field">
+                <label for="upLyrics">Lirik (Opsional)</label>
+                <textarea class="textarea" id="upLyrics" name="lyrics" placeholder="Tempel lirik lagu di sini..." style="min-height:110px;"></textarea>
+            </div>
+
+            <div class="form-row-2">
+                <div class="field">
+                    <label>File Audio *</label>
+                    <label class="dropzone" id="songDropzone" for="songInput">
+                        <span class="material-symbols-outlined">audio_file</span>
+                        <p id="songDropText">Klik atau seret file audio (.mp3, .wav, .m4a, .flac)</p>
+                        <input type="file" id="songInput" name="song" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac">
+                    </label>
+                </div>
+                <div class="field">
+                    <label>Cover Artwork (Opsional)</label>
+                    <label class="dropzone" id="coverDropzone" for="coverInput">
+                        <span class="material-symbols-outlined">image</span>
+                        <p id="coverDropText">Klik atau seret gambar cover (1:1 disarankan)</p>
+                        <input type="file" id="coverInput" name="cover" accept="image/*">
+                    </label>
+                </div>
+            </div>
+
+            <div id="uploadProgressWrap" class="hidden" style="margin-bottom:16px;">
+                <div style="display:flex;justify-content:space-between;font-size:13px;">
+                    <span id="progressText">Mengupload...</span>
+                    <span id="progressPct">0%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="uploadSubmitBtn" style="width:100%;padding:14px;">
+                <span class="material-symbols-outlined">cloud_upload</span>
+                <span>Publikasikan ke ShareLagu</span>
+            </button>
+        </div>
+
+        <aside class="studio-card" style="position:sticky;top:84px;">
+            <small style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent-hover);">Pratinjau Kartu</small>
+            <img id="coverPreview" src="/uploads/covers/default.png" alt="Preview cover" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius-lg);margin:14px 0;">
+            <h3 id="previewTitle" style="font-size:18px;font-weight:800;">Judul Lagu</h3>
+            <p id="previewArtist" style="font-size:14px;color:var(--text-secondary);margin-top:4px;">Nama Artis</p>
+            <p id="songName" style="font-size:12px;color:var(--text-muted);margin-top:12px;">Belum ada file audio dipilih</p>
+        </aside>
+    </form>
+
+    <section class="section-block" style="margin-top:34px;">
+        <div class="section-head">
+            <h2><span class="material-symbols-outlined">library_music</span> Karya Terbaru di Komunitas</h2>
+        </div>
+        <div id="uploadRecentTable"></div>
+    </section>
+</div>

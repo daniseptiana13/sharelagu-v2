@@ -1,0 +1,36 @@
+{
+  "name": "sharelagu",
+  "version": "2.0.0",
+  "description": "ShareLagu v2 — Platform musik sosial ala Spotify untuk mendengarkan, berbagi, dan mengunggah karya musik sendiri.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "node -e \"console.log('Run server with npm start and test endpoints')\""
+  },
+  "keywords": [
+    "sharelagu",
+    "music",
+    "streaming",
+    "social-music",
+    "spotify-style",
+    "express"
+  ],
+  "author": "Dani Septiana",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "lowdb": "^1.0.0",
+    "multer": "^2.2.0",
+    "music-metadata": "^11.13.0",
+    "mysql2": "^3.22.5",
+    "node-id3": "^0.2.9",
+    "sharp": "^0.35.2",
+    "uuid": "^14.0.1"
+  }
+}

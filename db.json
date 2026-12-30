@@ -1,0 +1,397 @@
+{
+  "songs": [
+    {
+      "id": 20260001,
+      "title": "Senja di Jakarta",
+      "artist": "Nara Studio",
+      "album": "Catatan Kota",
+      "albumType": "ep",
+      "trackNumber": 1,
+      "discNumber": 1,
+      "genre": "Indie Pop",
+      "language": "Indonesia",
+      "year": 2026,
+      "duration": 16,
+      "description": "Lagu indie bernuansa senja setelah hujan reda di sudut Jakarta. Direkam di kamar dengan synth hangat.",
+      "lyrics": "Lampu kota menyala pelan\nJejak hujan masih tersimpan\nKita pulang membawa cerita\nDi bawah langit senja Jakarta...",
+      "filename": "demo-senja-jakarta.wav",
+      "url": "/songs/stream/20260001",
+      "coverUrl": "/uploads/covers/demo-senja-jakarta.webp",
+      "uploadedBy": 2,
+      "userId": 2,
+      "plays": 343,
+      "likes": 2,
+      "createdAt": "2026-12-20T10:30:00.000Z",
+      "uploadedAt": "2026-12-20T10:30:00.000Z",
+      "lastPlayed": 1798071388699
+    },
+    {
+      "id": 20260002,
+      "title": "Kopi Malam",
+      "artist": "Rizky Beats",
+      "album": "Sudut Kafe",
+      "albumType": "single",
+      "trackNumber": 1,
+      "discNumber": 1,
+      "genre": "Lo-Fi",
+      "language": "Indonesia",
+      "year": 2026,
+      "duration": 16,
+      "description": "Instrumental santai buat nemenin ngetik kode, belajar, atau melamun ditemani secangkir kopi.",
+      "lyrics": "",
+      "filename": "demo-kopi-malam.wav",
+      "url": "/songs/stream/20260002",
+      "coverUrl": "/uploads/covers/demo-kopi-malam.webp",
+      "uploadedBy": 3,
+      "userId": 3,
+      "plays": 289,
+      "likes": 2,
+      "createdAt": "2026-12-21T14:20:00.000Z",
+      "uploadedAt": "2026-12-21T14:20:00.000Z",
+      "lastPlayed": 1798068451958
+    },
+    {
+      "id": 20260003,
+      "title": "Ombak Senja",
+      "artist": "Dani Septiana",
+      "album": "Langit Pesisir",
+      "albumType": "album",
+      "trackNumber": 1,
+      "discNumber": 1,
+      "genre": "Akustik",
+      "language": "Indonesia",
+      "year": 2026,
+      "duration": 16,
+      "description": "Sketsa melodi pantai di sore hari — dibuat sebagai karya demo pertama di ShareLagu v2!",
+      "lyrics": "Dengar ombak bercerita pelan\nAngin malam membawa tenang\nBiarkan waktu berhenti sejenak\nMenikmati cahaya rembulan...",
+      "filename": "demo-ombak-senja.wav",
+      "url": "/songs/stream/20260003",
+      "coverUrl": "/uploads/covers/demo-ombak-senja.webp",
+      "uploadedBy": 1,
+      "userId": 1,
+      "plays": 418,
+      "likes": 2,
+      "createdAt": "2026-12-22T09:15:00.000Z",
+      "uploadedAt": "2026-12-22T09:15:00.000Z",
+      "lastPlayed": 1798070551958
+    },
+    {
+      "id": 20260004,
+      "title": "Lampu Kota",
+      "artist": "Rizky Beats",
+      "album": "Midnight Drive",
+      "albumType": "ep",
+      "trackNumber": 1,
+      "discNumber": 1,
+      "genre": "Electronic",
+      "language": "Instrumental",
+      "year": 2026,
+      "duration": 16,
+      "description": "Beat synth elektronik lembut dengan nuansa jalan tol malam hari.",
+      "lyrics": "",
+      "filename": "demo-lampu-kota.wav",
+      "url": "/songs/stream/20260004",
+      "coverUrl": "/uploads/covers/demo-lampu-kota.webp",
+      "uploadedBy": 3,
+      "userId": 3,
+      "plays": 254,
+      "likes": 1,
+      "createdAt": "2026-12-22T18:45:00.000Z",
+      "uploadedAt": "2026-12-22T18:45:00.000Z",
+      "lastPlayed": 1798065451958
+    },
+    {
+      "id": 20260005,
+      "title": "Ruang Sunyi",
+      "artist": "Nara Studio",
+      "album": "Catatan Kota",
+      "albumType": "ep",
+      "trackNumber": 2,
+      "discNumber": 1,
+      "genre": "Akustik",
+      "language": "Indonesia",
+      "year": 2026,
+      "duration": 16,
+      "description": "Track kedua dari EP Catatan Kota. Fokus pada ketenangan dan arpeggio hangat.",
+      "lyrics": "Di balik tirai jendela pagi\nCahaya masuk menghangatkan hati\nTak perlu terburu-buru pergi\nSemua indah pada waktunya nanti...",
+      "filename": "demo-ruang-sunyi.wav",
+      "url": "/songs/stream/20260005",
+      "coverUrl": "/uploads/covers/demo-ruang-sunyi.webp",
+      "uploadedBy": 2,
+      "userId": 2,
+      "plays": 196,
+      "likes": 1,
+      "createdAt": "2026-12-23T08:00:00.000Z",
+      "uploadedAt": "2026-12-23T08:00:00.000Z",
+      "lastPlayed": 1798063651958
+    },
+    {
+      "id": 20260006,
+      "title": "Jejak Malam",
+      "artist": "Dani Septiana",
+      "album": "Langit Pesisir",
+      "albumType": "album",
+      "trackNumber": 2,
+      "discNumber": 1,
+      "genre": "Pop",
+      "language": "Indonesia",
+      "year": 2026,
+      "duration": 16,
+      "description": "Komposisi pop atmosferik dengan ketukan lembut untuk perjalanan pulang.",
+      "lyrics": "Melangkah jauh menyusuri malam\nMengingat semua mimpi yang dalam\nTak pernah ragu untuk mencoba\nMenulis nada penuh makna...",
+      "filename": "demo-jejak-malam.wav",
+      "url": "/songs/stream/20260006",
+      "coverUrl": "/uploads/covers/default.png",
+      "uploadedBy": 1,
+      "userId": 1,
+      "plays": 176,
+      "likes": 1,
+      "createdAt": "2026-12-23T12:10:00.000Z",
+      "uploadedAt": "2026-12-23T12:10:00.000Z",
+      "lastPlayed": 1798071254159
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "dani",
+      "displayName": "Dani Septiana",
+      "email": "dani@sharelagu.local",
+      "password": "$2b$10$21a8QgNrckYNKvr8AWCw.uLA.XqFh4P8dySQC2F/.nX58X727dRfy",
+      "avatar": "/uploads/avatar/default.png",
+      "banner": "/uploads/banner/default.jpg",
+      "bio": "Kreator & pendiri ShareLagu. Berbagi musik indie, akustik, dan karya komunitas.",
+      "verified": true,
+      "role": "admin",
+      "followers": 2,
+      "following": 2,
+      "joinedAt": "2026-07-03T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "username": "nara_studio",
+      "displayName": "Nara Studio",
+      "email": "nara@sharelagu.local",
+      "password": "$2b$10$21a8QgNrckYNKvr8AWCw.uLA.XqFh4P8dySQC2F/.nX58X727dRfy",
+      "avatar": "/uploads/covers/demo-senja-jakarta.webp",
+      "banner": "/uploads/banner/default.jpg",
+      "bio": "Kolektif musik kamar dari Jakarta. Indie pop, akustik, dan cerita kota.",
+      "verified": true,
+      "role": "artist",
+      "followers": 1,
+      "following": 1,
+      "joinedAt": "2026-12-10T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "username": "rizky_beats",
+      "displayName": "Rizky Beats",
+      "email": "rizky@sharelagu.local",
+      "password": "$2b$10$21a8QgNrckYNKvr8AWCw.uLA.XqFh4P8dySQC2F/.nX58X727dRfy",
+      "avatar": "/uploads/covers/demo-kopi-malam.webp",
+      "banner": "/uploads/banner/default.jpg",
+      "bio": "Produser lo-fi & electronic. Bebas dipakai buat teman kerja dan ngoding!",
+      "verified": false,
+      "role": "artist",
+      "followers": 1,
+      "following": 1,
+      "joinedAt": "2026-12-12T00:00:00Z"
+    }
+  ],
+  "playlists": [
+    {
+      "id": 30260001,
+      "userId": 1,
+      "name": "Fokus Ngoding Malam",
+      "description": "Track santai pilihan Dani untuk menemani coding & desain larut malam.",
+      "isPublic": true,
+      "coverUrl": "/uploads/covers/demo-kopi-malam.webp",
+      "songIds": [
+        20260002,
+        20260001,
+        20260004,
+        20260005
+      ],
+      "createdAt": "2026-12-22T20:00:00.000Z",
+      "updatedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": 30260002,
+      "userId": 2,
+      "name": "Sore & Hujan",
+      "description": "Playlist akustik dan indie pop lembut pas turun hujan.",
+      "isPublic": true,
+      "coverUrl": "/uploads/covers/demo-ombak-senja.webp",
+      "songIds": [
+        20260003,
+        20260005,
+        20260001,
+        20260006
+      ],
+      "createdAt": "2026-12-23T09:00:00.000Z",
+      "updatedAt": "2026-12-23T11:30:00.000Z"
+    }
+  ],
+  "favorites": [
+    {
+      "id": 1,
+      "userId": 1,
+      "songId": 20260001,
+      "createdAt": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "songId": 20260002,
+      "createdAt": "2026-12-22T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "songId": 20260003,
+      "createdAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "songId": 20260003,
+      "createdAt": "2026-12-22T13:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "songId": 20260004,
+      "createdAt": "2026-12-22T14:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "songId": 20260006,
+      "createdAt": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "id": 7,
+      "userId": 3,
+      "songId": 20260001,
+      "createdAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "songId": 20260002,
+      "createdAt": "2026-12-23T09:30:00.000Z"
+    },
+    {
+      "id": 9,
+      "userId": 3,
+      "songId": 20260005,
+      "createdAt": "2026-12-23T10:00:00.000Z"
+    }
+  ],
+  "follows": [
+    {
+      "id": 1,
+      "followerId": 1,
+      "followingId": 2,
+      "createdAt": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "followerId": 1,
+      "followingId": 3,
+      "createdAt": "2026-12-20T12:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "followerId": 2,
+      "followingId": 1,
+      "createdAt": "2026-12-21T08:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "followerId": 3,
+      "followingId": 1,
+      "createdAt": "2026-12-21T09:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 40260001,
+      "userId": 1,
+      "actorId": 2,
+      "type": "follow",
+      "message": "Nara Studio mulai mengikuti kamu",
+      "targetType": "user",
+      "targetId": "nara_studio",
+      "read": false,
+      "createdAt": "2026-12-23T10:00:00.000Z"
+    },
+    {
+      "id": 40260002,
+      "userId": 1,
+      "actorId": 3,
+      "type": "comment",
+      "message": "Rizky Beats mengomentari \"Ombak Senja\": \"Vibe pantainya dapet banget bro!\"",
+      "targetType": "song",
+      "targetId": 20260003,
+      "read": false,
+      "createdAt": "2026-12-23T11:15:00.000Z"
+    },
+    {
+      "id": 1798071254925,
+      "userId": 3,
+      "actorId": 1,
+      "type": "like",
+      "message": "Dani Septiana menyukai lagu \"Lampu Kota\"",
+      "targetType": "song",
+      "targetId": 20260004,
+      "read": false,
+      "createdAt": "2026-12-24T00:14:14.320Z"
+    }
+  ],
+  "history": [
+    {
+      "id": 1798071254447,
+      "songId": 20260006,
+      "userId": null,
+      "playedAt": "2026-12-24T00:14:14.159Z"
+    },
+    {
+      "id": 1798071389526,
+      "songId": 20260001,
+      "userId": null,
+      "playedAt": "2026-12-24T00:16:28.699Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 50260001,
+      "songId": 20260001,
+      "userId": 1,
+      "text": "Melodi synth-nya adem banget buat dengerin sore-sore!",
+      "createdAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": 50260002,
+      "songId": 20260002,
+      "userId": 2,
+      "text": "Langsung masuk playlist ngoding harian 🔥",
+      "createdAt": "2026-12-22T16:30:00.000Z"
+    },
+    {
+      "id": 50260003,
+      "songId": 20260003,
+      "userId": 3,
+      "text": "Vibe pantainya dapet banget bro!",
+      "createdAt": "2026-12-23T11:15:00.000Z"
+    }
+  ],
+  "reports": [],
+  "albums": [],
+  "genres": [],
+  "settings": {
+    "appName": "ShareLagu",
+    "version": "2.0.0",
+    "description": "Platform Musik Sosial untuk Semua Kreator"
+  }
+}

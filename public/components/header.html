@@ -1,0 +1,33 @@
+<header class="topbar">
+    <div class="topbar-left">
+        <a href="#home" aria-label="ShareLagu">
+            <img src="/assets/logo/logo.png" alt="ShareLagu" class="topbar-mobile-logo">
+        </a>
+        <div class="nav-arrows">
+            <button class="nav-arrow" onclick="history.back()" title="Kembali" aria-label="Kembali">
+                <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+            <button class="nav-arrow" onclick="history.forward()" title="Maju" aria-label="Maju">
+                <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+        </div>
+        <form class="topbar-search" id="topbarSearchForm" onsubmit="event.preventDefault(); window.submitGlobalSearch();">
+            <span class="material-symbols-outlined" style="font-size:20px;">search</span>
+            <input type="text" id="topbarSearchInput" placeholder="Cari lagu, artis, album, atau kreator..." autocomplete="off">
+        </form>
+    </div>
+
+    <div class="topbar-right">
+        <a href="#upload" class="btn btn-secondary btn-sm topbar-upload-btn">
+            <span class="material-symbols-outlined" style="font-size:18px;">cloud_upload</span>
+            <span>Upload</span>
+        </a>
+        <button class="icon-btn notif-btn hidden" id="notifBellBtn" title="Notifikasi" aria-label="Notifikasi" onclick="window.toggleNotifications()">
+            <span class="material-symbols-outlined">notifications</span>
+            <span class="notif-dot hidden" id="notifDot">0</span>
+        </button>
+        <div id="headerAuthArea">
+            <a href="#login" class="btn btn-white btn-sm">Masuk</a>
+        </div>
+    </div>
+</header>

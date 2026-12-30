@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShareLagu — Platform Musik Sosial</title>
+    <meta name="description" content="ShareLagu v2 adalah platform musik sosial ala Spotify tempat siapa saja bisa mendengarkan, berbagi, dan mengunggah karya musik sendiri.">
+    <meta name="keywords" content="ShareLagu, musik, berbagi lagu, streaming musik, playlist, upload musik, sosial musik">
+    <meta name="author" content="Dani Septiana">
+    <meta property="og:title" content="ShareLagu — Berbagi Musik Milikmu">
+    <meta property="og:description" content="Dengarkan, buat playlist, ikuti kreator favorit, dan unggah karya musikmu sendiri.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="/assets/logo/favicon.ico">
+    <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0" />
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/layout.css">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/search.css">
+    <link rel="stylesheet" href="/css/profile.css">
+    <link rel="stylesheet" href="/css/artist.css">
+    <link rel="stylesheet" href="/css/player2.css">
+</head>
+<body>
+
+<div class="shell">
+    <!-- SIDEBAR (Desktop) -->
+    <aside class="sidebar" aria-label="Navigasi utama">
+        <div class="sidebar-card">
+            <a href="#home" class="brand-link" aria-label="ShareLagu Beranda">
+                <img src="/assets/logo/logo.png" alt="ShareLagu" class="brand-logo">
+            </a>
+            <nav class="sidebar-nav">
+                <a href="#home" class="nav-item" data-nav="home">
+                    <span class="material-symbols-outlined">home</span>
+                    <span>Beranda</span>
+                </a>
+                <a href="#feed" class="nav-item" data-nav="feed">
+                    <span class="material-symbols-outlined">dynamic_feed</span>
+                    <span>Feed Kreator</span>
+                </a>
+                <a href="#search" class="nav-item" data-nav="search">
+                    <span class="material-symbols-outlined">search</span>
+                    <span>Cari</span>
+                </a>
+                <a href="#upload" class="nav-item" data-nav="upload">
+                    <span class="material-symbols-outlined">cloud_upload</span>
+                    <span>Upload Karya</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="sidebar-card sidebar-library">
+            <div class="sidebar-lib-head">
+                <a href="#library" class="sidebar-lib-title" data-nav="library">
+                    <span class="material-symbols-outlined">library_music</span>
+                    <span>Koleksi Kamu</span>
+                </a>
+                <button class="icon-btn" id="sidebarCreatePlaylistBtn" title="Buat Playlist Baru" aria-label="Buat Playlist Baru">
+                    <span class="material-symbols-outlined">add</span>
+                </button>
+            </div>
+
+            <div class="sidebar-lib-list" id="sidebarLibraryList">
+                <a href="#favorite" class="lib-mini-item">
+                    <div class="lib-mini-thumb liked-box">
+                        <span class="material-symbols-outlined filled">favorite</span>
+                    </div>
+                    <div class="lib-mini-info">
+                        <strong>Lagu Disukai</strong>
+                        <span>Koleksi favoritmu</span>
+                    </div>
+                </a>
+            </div>
+
+            <a href="#upload" class="btn btn-primary btn-sm sidebar-upload-cta">
+                <span class="material-symbols-outlined" style="font-size:18px;">upload</span>
+                <span>Upload Lagu</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT VIEWPORT -->
+    <div class="main-viewport">
+        <div id="header-container"></div>
+        <main id="app" tabindex="-1"></main>
+    </div>
+
+    <!-- PERSISTENT PLAYER BAR (Desktop Bar / Mobile Mini Player) -->
+    <div class="player-bar" id="miniPlayer" aria-label="Pemutar musik">
+        <div class="player-left">
+            <button class="player-cover-btn" id="openFullscreenCoverBtn" aria-label="Buka pemutar layar penuh">
+                <img id="player-cover" src="/uploads/covers/default.png" alt="Cover lagu">
+            </button>
+            <div class="player-meta" id="miniPlayerMeta">
+                <div class="player-title" id="current-title">Belum ada lagu</div>
+                <div class="player-artist" id="current-artist">Pilih lagu untuk mulai memutar</div>
+            </div>
+            <button class="icon-btn" id="miniLikeBtn" title="Sukai lagu" aria-label="Sukai lagu">
+                <span class="material-symbols-outlined">favorite</span>
+            </button>
+        </div>
+
+        <div class="player-center">
+            <div class="player-controls">
+                <button class="icon-btn" id="shuffleBtnMini" title="Acak" aria-label="Acak">
+                    <span class="material-symbols-outlined">shuffle</span>
+                </button>
+                <button class="icon-btn" id="prevBtn" title="Sebelumnya" aria-label="Lagu sebelumnya">
+                    <span class="material-symbols-outlined filled">skip_previous</span>
+                </button>
+                <button class="player-main-play" id="playBtn" title="Putar / Jeda" aria-label="Putar atau jeda">
+                    <span class="material-symbols-outlined filled">play_arrow</span>
+                </button>
+                <button class="icon-btn" id="nextBtn" title="Berikutnya" aria-label="Lagu berikutnya">
+                    <span class="material-symbols-outlined filled">skip_next</span>
+                </button>
+                <button class="icon-btn" id="repeatBtnMini" title="Ulangi" aria-label="Ulangi">
+                    <span class="material-symbols-outlined">repeat</span>
+                </button>
+            </div>
+            <div class="player-seek-row">
+                <span id="miniCurrentTime">0:00</span>
+                <input type="range" class="range-slider" id="miniProgressBar" min="0" max="100" step="0.1" value="0" aria-label="Progres lagu">
+                <span id="miniDuration">0:00</span>
+            </div>
+        </div>
+
+        <div class="player-right">
+            <button class="icon-btn" id="miniCommentsBtn" title="Komentar lagu" aria-label="Komentar lagu">
+                <span class="material-symbols-outlined">chat_bubble</span>
+            </button>
+            <button class="icon-btn" id="miniPlaylistBtn" title="Tambah ke playlist" aria-label="Tambah ke playlist">
+                <span class="material-symbols-outlined">playlist_add</span>
+            </button>
+            <button class="icon-btn" id="miniQueueBtn" title="Antrean" aria-label="Buka antrean">
+                <span class="material-symbols-outlined">queue_music</span>
+            </button>
+            <div class="volume-group">
+                <button class="icon-btn" id="muteBtn" title="Bisu" aria-label="Bisu">
+                    <span class="material-symbols-outlined">volume_up</span>
+                </button>
+                <input type="range" class="range-slider" id="volumeBar" min="0" max="1" step="0.01" value="0.85" aria-label="Volume">
+            </div>
+            <button class="icon-btn" id="expandPlayerBtn" title="Layar penuh" aria-label="Layar penuh">
+                <span class="material-symbols-outlined">open_in_full</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<div id="footer-container"></div>
+
+<!-- FULLSCREEN PLAYER (UPGRADED V3) -->
+<div class="fullscreen-player hidden" id="fullscreenPlayer" role="dialog" aria-label="Pemutar Layar Penuh">
+    <div class="fs-header">
+        <button class="icon-btn" id="closePlayer" aria-label="Tutup layar penuh">
+            <span class="material-symbols-outlined" style="font-size:30px;">keyboard_arrow_down</span>
+        </button>
+        <div class="fs-context">
+            <small>MEMAINKAN DARI</small>
+            <h4 id="player-context">ShareLagu</h4>
+        </div>
+        <button class="icon-btn" id="fsMoreBtn" title="Bagikan lagu" aria-label="Bagikan lagu">
+            <span class="material-symbols-outlined">share</span>
+        </button>
+    </div>
+
+    <div class="fs-body">
+        <div class="fs-cover-wrap" id="songInfo">
+            <img id="fullscreen-cover-img" src="/uploads/covers/default.png" alt="Cover lagu">
+        </div>
+
+        <div class="fs-info-row">
+            <div class="fs-info-text">
+                <h2 id="fs-title">Belum ada lagu</h2>
+                <p id="fs-artist">-</p>
+            </div>
+            <button class="icon-btn" id="fsLikeBtn" aria-label="Sukai lagu">
+                <span class="material-symbols-outlined" style="font-size:28px;">favorite</span>
+            </button>
+        </div>
+
+        <div class="fs-progress-area">
+            <input type="range" class="range-slider" id="progressBar" min="0" max="100" step="0.1" value="0" aria-label="Progres lagu">
+            <div class="fs-time-row">
+                <span id="currentTime">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="fs-controls">
+            <button class="icon-btn" id="shuffleBtn" title="Acak" aria-label="Acak">
+                <span class="material-symbols-outlined">shuffle</span>
+            </button>
+            <button class="icon-btn" id="fs-prev" title="Sebelumnya" aria-label="Lagu sebelumnya">
+                <span class="material-symbols-outlined filled" style="font-size:36px;">skip_previous</span>
+            </button>
+            <button class="fs-play-btn" id="fs-play" title="Putar / Jeda" aria-label="Putar atau jeda">
+                <span class="material-symbols-outlined filled">play_arrow</span>
+            </button>
+            <button class="icon-btn" id="fs-next" title="Berikutnya" aria-label="Lagu berikutnya">
+                <span class="material-symbols-outlined filled" style="font-size:36px;">skip_next</span>
+            </button>
+            <button class="icon-btn" id="repeatBtn" title="Ulangi" aria-label="Ulangi">
+                <span class="material-symbols-outlined">repeat</span>
+            </button>
+        </div>
+
+        <div class="fs-actions">
+            <button class="icon-btn" id="fsCommentsBtn" title="Komentar" aria-label="Komentar">
+                <span class="material-symbols-outlined">chat_bubble</span>
+            </button>
+            <button class="icon-btn" id="fsPlaylistBtn" title="Simpan ke Playlist" aria-label="Simpan ke Playlist">
+                <span class="material-symbols-outlined">playlist_add</span>
+            </button>
+            <button class="icon-btn" id="fsLyricsToggleBtn" title="Lihat Lirik" aria-label="Lihat Lirik">
+                <span class="material-symbols-outlined">lyrics</span>
+            </button>
+            <button class="icon-btn" id="queueButton" title="Antrean" aria-label="Buka antrean">
+                <span class="material-symbols-outlined">queue_music</span>
+            </button>
+            <button class="icon-btn" id="shareBtn" title="Bagikan" aria-label="Bagikan">
+                <span class="material-symbols-outlined">share</span>
+            </button>
+        </div>
+
+        <div class="fs-lyrics-box hidden" id="fsLyricsBox"></div>
+    </div>
+</div>
+
+<!-- QUEUE SHEET -->
+<div id="queueSheet" class="queue-sheet hidden" aria-label="Antrean lagu">
+    <div class="queue-handle"></div>
+    <div class="queue-head">
+        <div>
+            <h3>Antrean</h3>
+            <small>Memutar dari <span id="queueContext">ShareLagu</span></small>
+        </div>
+        <button class="icon-btn" id="closeQueueBtn" aria-label="Tutup antrean">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+    </div>
+    <div class="queue-current">
+        <img id="queueCurrentCover" src="/uploads/covers/default.png" alt="">
+        <div class="queue-current-info">
+            <strong id="queueCurrentTitle">Belum ada lagu</strong>
+            <span id="queueCurrentArtist">-</span>
+        </div>
+        <button class="icon-btn" id="queuePause" aria-label="Putar atau jeda">
+            <span class="material-symbols-outlined filled">play_arrow</span>
+        </button>
+    </div>
+    <div class="queue-divider">Berikutnya</div>
+    <div class="queue-list" id="queueList"></div>
+</div>
+
+<!-- NOTIFICATIONS PANEL -->
+<div id="notifPanel" class="notif-panel hidden" aria-label="Notifikasi"></div>
+
+<!-- MODAL ROOT -->
+<div id="modalRoot"></div>
+
+<!-- TOAST CONTAINER -->
+<div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+<!-- AUDIO ELEMENT -->
+<audio id="audioPlayer" preload="metadata"></audio>
+
+<!-- SCRIPTS (Modular v2 + upgraded player_v3.js) -->
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/player_v3.js"></script>
+<script src="/js/home.js"></script>
+<script src="/js/search.js"></script>
+<script src="/js/album.js"></script>
+<script src="/js/artist.js"></script>
+<script src="/js/user.js"></script>
+<script src="/js/profile.js"></script>
+<script src="/js/upload.js"></script>
+<script src="/js/router.js"></script>
+
+</body>
+</html>

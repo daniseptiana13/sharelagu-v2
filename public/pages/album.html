@@ -1,0 +1,32 @@
+<div class="detail-hero neutral">
+    <img id="albumCover" class="detail-cover" src="/uploads/covers/default.png" alt="Album Cover">
+    <div class="detail-info">
+        <small id="albumTypeBadge">Album</small>
+        <h1 id="albumTitle">Memuat...</h1>
+        <p><a href="#home" id="albumArtist" style="font-weight:700;color:#fff;">Memuat...</a></p>
+        <p id="albumMeta">0 Lagu</p>
+    </div>
+</div>
+<div class="detail-actions">
+    <button class="play-fab lg" onclick="playAlbum()" title="Putar album">
+        <span class="material-symbols-outlined filled" style="font-size:30px;">play_arrow</span>
+    </button>
+    <button class="btn btn-secondary" onclick="shuffleAlbum()">
+        <span class="material-symbols-outlined">shuffle</span>
+        <span>Acak</span>
+    </button>
+    <button class="btn btn-outline btn-sm" onclick="copyShareLink(location.href)">
+        <span class="material-symbols-outlined" style="font-size:18px;">share</span>
+        <span>Bagikan</span>
+    </button>
+</div>
+<div class="page-wrap" style="padding-top:0;" id="albumTracks">
+    <div class="track-table-head">
+        <span style="text-align:center;">#</span>
+        <span>Judul</span>
+        <span class="col-album">Album</span>
+        <span class="col-plays" style="text-align:right;">Putar</span>
+        <span style="text-align:right;">Durasi</span>
+    </div>
+    <div id="trackList"></div>
+</div>

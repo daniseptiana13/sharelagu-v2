@@ -1,0 +1,39 @@
+<div>
+    <div class="user-banner">
+        <img id="userBannerImg" src="/uploads/banner/default.jpg" alt="Banner">
+    </div>
+    <div class="profile-head">
+        <div class="profile-identity">
+            <img id="userAvatar" class="profile-avatar" src="/uploads/avatar/default.png" alt="Avatar">
+            <div class="profile-name-wrap">
+                <h1 id="userDisplayName">Memuat...</h1>
+                <p class="profile-handle" id="userUsername">@username</p>
+                <div id="userBadge"></div>
+            </div>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;">
+            <button class="btn btn-primary" id="followUserBtn">Ikuti</button>
+            <button class="btn btn-outline btn-sm" onclick="copyShareLink(location.href)">
+                <span class="material-symbols-outlined" style="font-size:18px;">share</span>
+                <span>Bagikan</span>
+            </button>
+        </div>
+    </div>
+
+    <p class="profile-bio" id="userBio">Belum ada bio.</p>
+
+    <div class="profile-stats">
+        <div class="stat-box"><strong id="uploadCount">0</strong><span>Lagu</span></div>
+        <div class="stat-box"><strong id="playCount">0</strong><span>Pemutaran</span></div>
+        <div class="stat-box"><strong id="likeCount">0</strong><span>Likes</span></div>
+        <div class="stat-box"><strong id="followerCount">0</strong><span>Pengikut</span></div>
+        <div class="stat-box"><strong id="followingCount">0</strong><span>Mengikuti</span></div>
+    </div>
+
+    <div class="profile-tabs" id="userProfileTabs">
+        <button class="chip active" data-tab="uploads">Lagu Upload</button>
+        <button class="chip" data-tab="playlists">Playlist</button>
+    </div>
+
+    <div class="profile-content" id="userProfileContent"></div>
+</div>
