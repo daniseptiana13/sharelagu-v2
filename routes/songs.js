@@ -1,8 +1,14 @@
 const express = require("express");
 const path = require("path");
 const fs = require("fs");
-const sharp = require("sharp");
 const router = express.Router();
+
+let sharp = null;
+try {
+    sharp = require("sharp");
+} catch {
+    console.warn("ℹ️  sharp tidak tersedia di platform ini — upload gambar akan disimpan tanpa resize otomatis.");
+}
 
 const db = require("../db");
 const { sanitizeUser, createNotification } = db;
@@ -65,6 +71,9 @@ async function extractAudioDuration(filePath) {
 }
 
 async function optimizeCover(filePath) {
+    if (!sharp) {
+        return "/uploads/covers/" + path.basename(filePath);
+    }
     try {
         const outName = path.basename(filePath, path.extname(filePath)) + ".webp";
         const outPath = path.join(path.dirname(filePath), outName);

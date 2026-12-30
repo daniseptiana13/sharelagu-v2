@@ -1,8 +1,14 @@
 const express = require("express");
 const path = require("path");
 const fs = require("fs");
-const sharp = require("sharp");
 const router = express.Router();
+
+let sharp = null;
+try {
+    sharp = require("sharp");
+} catch {
+    // Disimpan tanpa resize jika sharp tidak tersedia (mis. Termux android-arm64)
+}
 
 const db = require("../db");
 const { sanitizeUser, sanitizeSelf, createNotification } = db;
@@ -36,6 +42,9 @@ function enrichUser(user, viewerId = null) {
 }
 
 async function optimizeImage(filePath, width, height, prefix) {
+    if (!sharp) {
+        return `/uploads/${prefix}/${path.basename(filePath)}`;
+    }
     try {
         const outName = path.basename(filePath, path.extname(filePath)) + ".webp";
         const outPath = path.join(path.dirname(filePath), outName);
